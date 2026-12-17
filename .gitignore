@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets/
+*.o
+*.a
+a.out
+*.swp
+.vscode/
+.DS_Store
+/ex00/Fixed
+/ex01/Fixed
+/ex02/Fixed
