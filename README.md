@@ -1,5 +1,7 @@
 # C++ Module 02 · Fixed-point numbers
 
+[C++ coursework index](https://github.com/el-ouajid/42-cursus#c98-coursework) · [Previous module (CPP_01)](https://github.com/el-ouajid/CPP_01) · [Next module (CPP_03)](https://github.com/el-ouajid/CPP_03)
+
 Canonical class form and fixed-point arithmetic using an integer representation. Coursework from the 42 Network, built with the C++98 standard.
 
 | Exercise | Focus | Executable |
